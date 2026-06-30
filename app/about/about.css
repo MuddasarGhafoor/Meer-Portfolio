@@ -1,0 +1,107 @@
+.about {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: auto;
+  gap: 10px;
+}
+
+.profile-panel {
+  width: 90%;
+  margin: auto;
+  height: fit-content;
+  background: var(--bg-secondary);
+  padding: 25px 50px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  border: var(--border);
+  display: flex;
+  align-items: center;
+}
+
+.profile-img {
+  width: 30%;
+  transition: all var(--transition);
+}
+
+.profile-img:hover {
+  transform: scale(1.1);
+}
+
+.profile {
+  margin-left: 20px;
+}
+
+.contact-list p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.contact-list p strong {
+  margin-right: 10px;
+  color: var(--text-primary);
+}
+
+.about-content {  
+  width: 90%;
+  margin: auto;
+  height: fit-content;
+  padding: 25px 50px;
+  border-radius: 20px;
+  background: var(--bg-secondary);
+  backdrop-filter: blur(10px);
+  border: var(--border);
+  display: flex;
+  flex-direction: column;
+}
+
+.background {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 10px;
+}
+
+.background h2 {
+  color: var(--secondary);
+  margin: 20px 0;
+  font-size: 28px;
+}
+
+.timeline {
+  border-left: var(--border);
+  padding-left: 25px;
+}
+
+.timeline-item {
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  position: relative;
+}
+
+.timeline-item::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: var(--secondary);
+  border-radius: 50%;
+  position: absolute;
+  left: -30px;
+  top: 10px;
+}
+
+.timeline-item .year {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.timeline-item h3 {
+  margin: 4px 0;
+  font-size: 20px;
+}
+
+.timeline-item p {
+  font-size: 14px;
+  color: var(--text-secondary);
+}

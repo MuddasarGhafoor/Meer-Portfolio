@@ -13,6 +13,7 @@ A glassmorphism personal portfolio built with Next.js 14 and pure CSS. Frosted-g
 ![CSS3](https://img.shields.io/badge/CSS-pure-1572B6?logo=css&logoColor=white)
 ![Nodemailer](https://img.shields.io/badge/Nodemailer-8-22B573?logo=gmail&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-000000?logo=vercel&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-4D4DFF)](LICENSE)
 
 </div>
 
@@ -174,7 +175,9 @@ This is a demonstration project, not the author's official portfolio. The projec
 
 ## License
 
-This repository doesn't include a license yet, so all rights are reserved by default.
+The source code is released under the [MIT License](LICENSE). © 2026 Muddasar Ali Ghafoor.
+
+The profile photo (`public/pic.png`), the CV (`public/Muddasar Ali Ghafoor.pdf`) and the background photo (`public/bg.jpg`) are **not** covered by the license and may not be reused without permission.
 
 ---
 

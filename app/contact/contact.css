@@ -71,18 +71,7 @@ textarea {
   max-width: 400px;
   margin-left: auto;
   margin-right: auto;
+  color: #222;
   background-color: var(--text-secondary);
   transition: all var(--transition);
-}
-
-.form-status.sending {
-  color: gray;
-}
-
-.form-status.success {
-  color: green;
-}
-
-.form-status.error {
-  color: red;
 }

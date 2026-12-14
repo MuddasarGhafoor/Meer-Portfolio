@@ -100,32 +100,33 @@ export interface Project {
   tech: string[];
 }
 
+// made-up projects: this site is a demo, see components/ProjectNotice
 export const projects: Project[] = [
   {
     id: 1,
-    title: "FDTMS",
+    title: "Demo Shop",
     description:
-      "Flood Donation Tracking Management System is a transparent web-based platform designed to manage and track flood relief donations in real-time. Victim register and request for Aid, Provider register and provide different types of Aid. Staff of FDTMS assign a specific provider to deliver aid to victim according to need. Admin control overall flow of the portal and generate reports.",
-    image: "/projects/Project_01.png",
+      "A made-up online store used to fill this card. Visitors would browse products by category, add them to a cart and check out in a few steps. The text only shows how a project description looks here.",
+    image: "/projects/demo-shop.webp",
     link: "#",
-    tech: ["devicon-nextjs-plain", "devicon-azuresqldatabase-plain", "devicon-css3-plain"]
+    tech: ["devicon-nextjs-plain", "devicon-mongodb-plain", "devicon-css3-plain"]
   },
   {
     id: 2,
-    title: "Portfolio Website",
+    title: "Demo Blog",
     description:
-      "Personal Portfolio Website designed using Next.js and pure css. Contains a left sidebar as header and a right sidebar as footer. Fully Responsive design with user-friendly UI. Describe my personal and professional information like experience, skills and services. Work Section contains some of my projects list.",
-    image: "/projects/Project_02.png",
+      "A made-up blog used to fill this card. Writers would draft posts, add cover images and publish them, while readers search by topic. The text only shows how a project description looks here.",
+    image: "/projects/demo-blog.webp",
     link: "#",
-    tech: ["devicon-nextjs-plain", "devicon-css3-plain"]
+    tech: ["devicon-react-original", "devicon-css3-plain"]
   },
   {
     id: 3,
-    title: "CODEPLAY",
+    title: "Demo Dashboard",
     description:
-      "CODEPLAY is an additional part of my personal portfolio website but focusing only on the projects. This website showcase all of my work(projects) I have ever done. It describe each project in details, with screenshots, descriptions, working, and every detail related to each page of all projects.",
-    image: "/projects/Project_03.png",
+      "A made-up dashboard used to fill this card. A team would follow its numbers through cards and charts that update during the day. The text only shows how a project description looks here.",
+    image: "/projects/demo-dashboard.webp",
     link: "#",
-    tech: ["devicon-nextjs-plain", "devicon-css3-plain"]
+    tech: ["devicon-nextjs-plain", "devicon-postgresql-plain", "devicon-css3-plain"]
   }
 ];

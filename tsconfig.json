@@ -26,8 +26,7 @@
     "next-env.d.ts",
     ".next/types/**/*.ts",
     "**/*.ts",
-    "**/*.tsx",
-    "app/api/contact/route.ts"
+    "**/*.tsx"
   ],
   "exclude": [
     "node_modules"

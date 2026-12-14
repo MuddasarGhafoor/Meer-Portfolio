@@ -4,14 +4,13 @@
 
 # Meer Portfolio
 
-A glassmorphism personal portfolio built with Next.js 14 and pure CSS. Frosted-glass sidebars for navigation and social links, pages for skills, services and projects, and a contact form that sends real emails through Nodemailer.
+A glassmorphism personal portfolio built with Next.js 14 and pure CSS. Frosted-glass sidebars for navigation and social links, and pages for skills, services and projects. It's a demo, so its content is made up.
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-meer--glassy--portfolio.vercel.app-4D4DFF?style=for-the-badge&logo=vercel&logoColor=white)](https://meer-glassy-portfolio.vercel.app/)
 
 ![Next.js](https://img.shields.io/badge/Next.js-14-000000?logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
 ![CSS3](https://img.shields.io/badge/CSS-pure-1572B6?logo=css&logoColor=white)
-![Nodemailer](https://img.shields.io/badge/Nodemailer-8-22B573?logo=gmail&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-000000?logo=vercel&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4D4DFF)](LICENSE)
 
@@ -52,13 +51,12 @@ Meer Portfolio was built as a first personal portfolio website. It was later rep
 | **About** | Profile card with contact details · about text · experience and education timelines · years of experience calculated automatically from a start date |
 | **Skills** | Six service cards · skills grouped into six categories with [Devicon](https://devicon.dev/) logos |
 | **Work** | Project cards with screenshot, description, tech icons and a link |
-| **Contact** | Form with validation and live status messages, sent to your inbox by a Next.js route handler |
+| **Contact** | Form with validation that shows a demo message instead of sending anything |
 
 ### Highlights
 
 - **Glassmorphism UI**: frosted panels made with `backdrop-filter`, translucent borders and a blurred background image.
 - **Sidebar navigation** that highlights the current page.
-- **Working contact form**: `POST /api/contact` sends the message through Gmail SMTP with Nodemailer.
 - **Content kept in one file**: skills, services and projects are plain data in [`lib/data.ts`](lib/data.ts), so the pages update without touching markup.
 - **Responsive layout** with breakpoints at 1024px, 768px and 480px.
 - **Project notice**: an info button in the corner opens a popup explaining that this is a demo portfolio.
@@ -67,10 +65,9 @@ Meer Portfolio was built as a first personal portfolio website. It was later rep
 
 | Layer | Technology |
 | --- | --- |
-| Framework | [Next.js 14](https://nextjs.org/) (App Router, Route Handlers) |
+| Framework | [Next.js 14](https://nextjs.org/) (App Router) |
 | UI | React 18, pure CSS (no UI library), [Font Awesome 6](https://fontawesome.com/), [Devicon](https://devicon.dev/) |
-| Email | [Nodemailer](https://nodemailer.com/) over Gmail SMTP |
-| Language | JavaScript pages, TypeScript for data and the API route |
+| Language | JavaScript pages, TypeScript for data |
 | Hosting | [Vercel](https://vercel.com/) |
 
 ## Project structure
@@ -78,7 +75,6 @@ Meer Portfolio was built as a first personal portfolio website. It was later rep
 ```text
 app/
 ├── about/           # About page and styles
-├── api/contact/     # Route handler that emails contact form messages
 ├── contact/         # Contact form (client component) and styles
 ├── skills/          # Services and skills page and styles
 ├── work/            # Projects page and styles
@@ -103,7 +99,6 @@ docs/screenshots/    # Images used in this README
 
 - [Node.js](https://nodejs.org/) 18.17 or later
 - [pnpm](https://pnpm.io/) (npm or yarn also work)
-- A Gmail account with an [App Password](https://myaccount.google.com/apppasswords), if you want the contact form to send emails
 
 ### 1. Clone and install
 
@@ -113,20 +108,7 @@ cd Meer-Portfolio
 pnpm install
 ```
 
-### 2. Configure the environment
-
-Copy [`.env.example`](.env.example) to `.env.local` and fill it in:
-
-```env
-EMAIL_USER=your-address@gmail.com
-EMAIL_PASS=your-16-character-app-password
-```
-
-`EMAIL_USER` is both the account that sends the email and the inbox that receives contact form messages. `EMAIL_PASS` must be a Gmail App Password (this needs 2-Step Verification turned on), not your normal Gmail password.
-
-The rest of the site works without these variables. Only the contact form needs them.
-
-### 3. Run the app
+### 2. Run the app
 
 ```bash
 pnpm dev
@@ -159,8 +141,7 @@ Open [http://localhost:3000](http://localhost:3000).
 The live version runs on Vercel:
 
 1. Import the repository into [Vercel](https://vercel.com/new).
-2. Add the `EMAIL_USER` and `EMAIL_PASS` environment variables.
-3. Deploy.
+2. Deploy. No environment variables are needed.
 
 ## Demo notice
 
@@ -169,8 +150,7 @@ This is a demonstration project, not the author's official portfolio. The projec
 ## Known limitations
 
 - The social links in the right sidebar point to `#` placeholders.
-- The contact form has no spam protection or rate limiting.
-- Form input is placed into the email's HTML without escaping. Escape it and use the visitor's address as `replyTo` before relying on the form.
+- The contact form doesn't send messages. Connect `handleSubmit` in [`app/contact/page.js`](app/contact/page.js) to your own endpoint to use it.
 - Images use plain `<img>` tags rather than `next/image`.
 
 ## License

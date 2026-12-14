@@ -11,28 +11,10 @@ export default function Contact() {
     setFormData({ ...formData, [target.name]: target.value });
   };
 
-  const handleSubmit = async (e) => {
+  /* this site is a demo, so the form only shows how it would respond */
+  const handleSubmit = (e) => {
     e.preventDefault();
-    setStatus("Sending...");
-
-    try {
-      const res = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(formData),
-      });
-
-      const data = await res.json();
-
-      if (res.ok) {
-        setStatus("Message sent successfully!");
-        setFormData({ name: "", email: "", message: "" });
-      } else {
-        setStatus(data.error || "Failed to send message");
-      }
-    } catch (err) {
-      setStatus("Error sending message");
-    }
+    setStatus("This is a demo site, so your message was not sent.");
   };
 
   return (
@@ -82,10 +64,7 @@ export default function Contact() {
           </button>
         </form>
         {status && (
-          <p
-            className={`form-status ${status.includes("successfully") ? "success" : status.includes("Error") ? "error" : "sending"
-              }`}
-          >
+          <p className="form-status" role="status">
             {status}
           </p>
         )}
